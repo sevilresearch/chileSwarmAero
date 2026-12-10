@@ -1,0 +1,16 @@
+metric,value
+ground_truth_source,unreal_farm/presentation_crop_layout.csv
+prediction_source,results/perception/20260926_212333/perception_results.csv
+evaluated_cells,72
+correct_task_predictions,72
+task_accuracy,1.0
+task_accuracy_percent,100.0
+correct_color_predictions,72
+color_accuracy_percent,100.0
+macro_precision,1.0
+macro_recall,1.0
+macro_f1_score,1.0
+minimum_confidence_percent,68.5704
+mean_confidence_percent,77.77297638888889
+maximum_confidence_percent,83.2475
+misclassified_cells,0

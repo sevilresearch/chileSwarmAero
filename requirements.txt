@@ -1,0 +1,6 @@
+matplotlib==3.11.0
+msgpack==1.2.2
+numpy==2.5.0
+pandas==3.0.4
+pillow==12.2.0
+rpc-msgpack==0.6

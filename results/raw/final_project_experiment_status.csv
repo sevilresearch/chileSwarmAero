@@ -1,0 +1,8 @@
+experiment,planner,scenario,rows,columns,failure_after_completed_cells,target_runs,eligible_ledger_runs,perception_validated_runs,remaining_runs,status,mission_ids,validation_basis
+LP unequal-workload full field,WorkloadBalancingLPPlanner,unequal_workload_full_field,15,12,,1,1,1,0,COMPLETE,20261110_120839,Final-configuration AirSim ledger plus independent perception evaluation
+PCP unequal-workload full field,PCPPlanner,unequal_workload_full_field,15,12,,1,1,1,0,COMPLETE,20261110_104951,Final-configuration AirSim ledger plus independent perception evaluation
+LP early failure,LPPlanner,early_single_uav_failure,6,12,8,1,1,1,0,COMPLETE,20260926_212333,Final-configuration AirSim ledger plus independent perception evaluation
+LP middle failure,LPPlanner,middle_single_uav_failure,6,12,36,1,1,1,0,COMPLETE,20261005_044914,Final-configuration AirSim ledger plus independent perception evaluation
+LP late failure,LPPlanner,late_single_uav_failure,6,12,58,1,1,1,0,COMPLETE,20261005_051407,Final-configuration AirSim ledger plus independent perception evaluation
+PCP controlled unequal workload,PCPPlanner,controlled_unequal_workload,6,4,,1,1,0,0,COMPLETE,20261117_191043,"Workload validation, 24 images/actions, zero action mismatches, and safe landing"
+LP controlled unequal workload,WorkloadBalancingLPPlanner,controlled_unequal_workload,6,4,,1,1,0,0,COMPLETE,20261117_192346,"Workload validation, 24 images/actions, zero action mismatches, safe landing, and four helper completions"

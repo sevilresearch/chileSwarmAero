@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this implementation or its experimental results, please cite this repository and the accompanying MS project report."
+title: "Multi-UAV Agricultural Coverage Planning and Workload Balancing in Cosys-AirSim"
+type: software
+authors:
+  - family-names: "Gutierrez"
+    given-names: "Manuel"
+version: 1.0.0
+date-released: 2026-11-17

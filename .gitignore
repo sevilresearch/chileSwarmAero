@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and IDEs
+.venv/
+venv/
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Runtime output
+logs/*
+!logs/.gitkeep
+outputs/
+*.log
+
+# Generated media and temporary data
+*.tmp
+*.bak
+~$*
+
+# Unreal-generated directories if an environment is placed beside this code
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/

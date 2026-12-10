@@ -1,0 +1,4 @@
+class,ground_truth_count,prediction_count,true_positive,false_positive,false_negative,precision,recall,f1_score
+inspection,58,58,58,0,0,1.0,1.0,1.0
+watering,54,54,54,0,0,1.0,1.0,1.0
+planting,68,68,68,0,0,1.0,1.0,1.0
