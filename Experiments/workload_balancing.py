@@ -14,9 +14,8 @@ ACTION_SERVICE_DURATIONS = {
     "planting": 50.0,
 }
 
-# Scaled full-field profile.  The 1:3:5 ratio represents the advisor's
-# inspection/planting/watering workload example while keeping a 180-station
-# AirSim mission practical to run and record.
+# Scale the full-field tasks to 1 s for inspection, 3 s for watering,
+# and 5 s for planting so the 180-station mission is practical to record.
 FULL_FIELD_ACTION_DURATIONS = {
     "inspection": 1.0,
     "watering": 3.0,
@@ -155,13 +154,11 @@ def _run_parallel_airsim_workload(
         durations,
         realtime_scale,
 ):
-    """Run truly independent physical cycles for the AirSim UAVs.
+    """Run AirSim UAVs with independent service timers.
 
-    Movement and image capture are blocking AirSim operations.  Giving every
-    UAV its own one-thread worker and RPC client prevents a slow watering or
-    planting vehicle from blocking a faster inspection vehicle's next
-    dispatch.  Planning and grid updates remain on this main thread so target
-    reservations and helper transfers stay deterministic and collision-safe.
+    Each UAV has its own worker and RPC client for movement and image capture.
+    The main thread schedules each UAV as it becomes ready, tracks station
+    reservations, and coordinates simultaneous row transfers.
     """
     service_time = {drone.drone_id: 0.0 for drone in drones}
     last_action_finish = {drone.drone_id: 0.0 for drone in drones}

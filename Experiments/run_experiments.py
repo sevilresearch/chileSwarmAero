@@ -144,9 +144,9 @@ def run_simulation(
                     ]
                 )
 
-            # In AirSim, the downward camera is the local sensor and its
-            # classification selects the action.  Capture before changing
-            # logical crop state so the image is the mission ground truth.
+            # Capture the crop before changing its logical state. The camera
+            # provides the observation that selects the action. The farm
+            # layout CSV supplies the expected action for the perception audit.
             camera_decisions = {}
             unvisited_moves = [
                 (drone, row, col, None)
